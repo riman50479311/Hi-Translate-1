@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "Hi Translate",
+    "packageName": "com.zaz.translate",
+    "versionCode": 2024101216,
+    "updateUrl": "https://t.me/romanticboymizan1",
+    "title": "নতুন আপডেট উপলব্ধ!",
+    "description": "আপনার অ্যাপের এই ভার্সনটি পুরোনো হয়ে গেছে। সব নতুন ফিচার পেতে নিচের বাটনে ক্লিক করে এখনই আপডেট করে নিন।",
+    "isForce": true,
+    "isExpired": true,
+    "expiryDate": "2026-04-03",
+    "closeButtonText": "পরে করব",
+    "updateButtonText": "আপডেট নিন"
+  }
+]
